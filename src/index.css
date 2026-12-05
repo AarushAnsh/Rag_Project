@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* App colours, used as bg-page, bg-card, text-muted, border-line... */
+@theme {
+  --color-page: #fdf6ee;
+  --color-card: #ffffff;
+  --color-soft: #fffbf7;
+  --color-ink: var(--color-stone-900);
+  --color-muted: var(--color-stone-500);
+  --color-line: #ebd3bd;
+  --color-accent: #b77945;
+  --color-accent-hover: #a5693a;
+  --color-tint: #fdf3e8;
+  --color-chip: #f7e8d8;
+  --color-chip-ink: #8a5426;
+}
+
+/* Plain `border` uses the line colour instead of Tailwind v4's default (currentColor) */
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    border-color: var(--color-line);
+  }
+
+  body {
+    min-height: 100vh;
+    color: var(--color-ink);
+    background: linear-gradient(135deg, #fdf6ee 0%, #f7e6d3 100%) fixed;
+  }
+}
