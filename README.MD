@@ -1,6 +1,6 @@
 # RAG Chatbot
 
-Upload a PDF or Markdown file and chat with it. The chatbot answers only from your document, and says "I don't know" if the answer isn't there.
+Upload a  Markdown file and chat with it. The chatbot answers only from your document, and says "I don't know" if the answer isn't there.
 
 ## Tech Stack
 - React, TypeScript, Vite
